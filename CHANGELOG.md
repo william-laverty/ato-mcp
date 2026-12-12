@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.3.2
+
+- **`mcp-remote` 0.16.6 → 0.17.2.** Sign-in and connection fixes: a request whose
+  response stream ends without an answer now fails instead of hanging, repeated 401s
+  under keep-alive no longer open a browser tab each time, the callback server is bound
+  before a mid-session sign-in opens the browser, and a refused token refresh is retried
+  without a scope. Sign-ins are stored in the same place, so nobody has to sign in again.
+- README: a new banner.
+- Housekeeping: refreshed dev dependencies. No client code changes.
+
 ## v2.3.1
 
 - **Better answers from the hosted service.** Search returns more relevant passages for
