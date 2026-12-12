@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/william-laverty/ato-mcp/main/assets/banner.png" alt="Australian Tax MCP. Your AI agent, fluent in Australian tax. The MCP server for Australian tax law." width="100%">
+
 # Australian Tax MCP Server
 
 **The Australian tax knowledge base for AI agents.**
